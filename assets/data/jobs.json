@@ -1,0 +1,170 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "title": "Senior Frontend Developer",
+      "company": "Tech Innovators Inc.",
+      "location": "San Francisco, CA",
+      "salary": "$120,000 - $150,000",
+      "type": "Full-time",
+      "description": "We're looking for an experienced Frontend Developer to join our dynamic team. You'll work on cutting-edge web technologies and help shape our product's future.",
+      "postedDate": "2024-06-18",
+      "requirements": ["React", "JavaScript", "CSS3", "Git"]
+    },
+    {
+      "id": 2,
+      "title": "Full Stack Developer",
+      "company": "Digital Solutions Ltd.",
+      "location": "New York, NY",
+      "salary": "$110,000 - $140,000",
+      "type": "Full-time",
+      "description": "Join our team as a Full Stack Developer. Work with modern web technologies and collaborate with talented engineers on impactful projects.",
+      "postedDate": "2024-06-17",
+      "requirements": ["Node.js", "React", "MongoDB", "JavaScript"]
+    },
+    {
+      "id": 3,
+      "title": "UI/UX Designer",
+      "company": "Creative Studio Co.",
+      "location": "Los Angeles, CA",
+      "salary": "$90,000 - $120,000",
+      "type": "Full-time",
+      "description": "Design beautiful and intuitive user interfaces for web and mobile applications. Work with cross-functional teams to bring designs to life.",
+      "postedDate": "2024-06-16",
+      "requirements": ["Figma", "UI Design", "User Research", "Prototyping"]
+    },
+    {
+      "id": 4,
+      "title": "Backend Developer",
+      "company": "Cloud Systems Inc.",
+      "location": "Seattle, WA",
+      "salary": "$115,000 - $145,000",
+      "type": "Full-time",
+      "description": "Build scalable backend systems using modern technologies. Work on microservices architecture and cloud infrastructure.",
+      "postedDate": "2024-06-15",
+      "requirements": ["Python", "PostgreSQL", "AWS", "Docker"]
+    },
+    {
+      "id": 5,
+      "title": "Frontend Engineer",
+      "company": "Tech Innovators Inc.",
+      "location": "Austin, TX",
+      "salary": "$105,000 - $135,000",
+      "type": "Full-time",
+      "description": "Help us build the next generation of web applications. Strong focus on performance, accessibility, and user experience.",
+      "postedDate": "2024-06-14",
+      "requirements": ["Vue.js", "JavaScript", "CSS", "Testing"]
+    },
+    {
+      "id": 6,
+      "title": "Data Scientist",
+      "company": "Analytics Pro",
+      "location": "Boston, MA",
+      "salary": "$125,000 - $160,000",
+      "type": "Full-time",
+      "description": "Analyze complex datasets and build predictive models. Collaborate with stakeholders to drive data-driven decisions.",
+      "postedDate": "2024-06-13",
+      "requirements": ["Python", "Machine Learning", "SQL", "Statistics"]
+    },
+    {
+      "id": 7,
+      "title": "DevOps Engineer",
+      "company": "Cloud Systems Inc.",
+      "location": "Denver, CO",
+      "salary": "$120,000 - $150,000",
+      "type": "Full-time",
+      "description": "Manage and optimize our cloud infrastructure. Build CI/CD pipelines and ensure system reliability and scalability.",
+      "postedDate": "2024-06-12",
+      "requirements": ["Kubernetes", "Docker", "AWS", "Jenkins"]
+    },
+    {
+      "id": 8,
+      "title": "Product Manager",
+      "company": "Digital Solutions Ltd.",
+      "location": "New York, NY",
+      "salary": "$130,000 - $170,000",
+      "type": "Full-time",
+      "description": "Lead product strategy and oversee the development of innovative solutions. Work cross-functionally with engineering and design.",
+      "postedDate": "2024-06-11",
+      "requirements": ["Product Strategy", "Analytics", "Communication", "Leadership"]
+    },
+    {
+      "id": 9,
+      "title": "QA Engineer",
+      "company": "Quality Assurance Pro",
+      "location": "Chicago, IL",
+      "salary": "$95,000 - $125,000",
+      "type": "Full-time",
+      "description": "Ensure product quality through comprehensive testing strategies. Develop automated test scripts and identify bugs.",
+      "postedDate": "2024-06-10",
+      "requirements": ["Selenium", "JavaScript", "Testing", "SQL"]
+    },
+    {
+      "id": 10,
+      "title": "Mobile Developer",
+      "company": "App Creators Ltd.",
+      "location": "San Francisco, CA",
+      "salary": "$110,000 - $140,000",
+      "type": "Full-time",
+      "description": "Develop iOS and Android applications using modern mobile development frameworks. Create seamless user experiences.",
+      "postedDate": "2024-06-09",
+      "requirements": ["React Native", "Swift", "Kotlin", "Mobile UI"]
+    },
+    {
+      "id": 11,
+      "title": "Senior Backend Developer",
+      "company": "Enterprise Solutions",
+      "location": "Dallas, TX",
+      "salary": "$130,000 - $160,000",
+      "type": "Full-time",
+      "description": "Design and implement scalable backend solutions for enterprise clients. Lead a team of junior developers.",
+      "postedDate": "2024-06-08",
+      "requirements": ["Java", "Spring Boot", "PostgreSQL", "Architecture"]
+    },
+    {
+      "id": 12,
+      "title": "Security Engineer",
+      "company": "CyberSafe Inc.",
+      "location": "Washington, DC",
+      "salary": "$130,000 - $160,000",
+      "type": "Full-time",
+      "description": "Protect our systems from security threats. Conduct security audits, implement security measures, and stay ahead of vulnerabilities.",
+      "postedDate": "2024-06-07",
+      "requirements": ["Cybersecurity", "Networking", "Encryption", "Penetration Testing"]
+    },
+    {
+      "id": 13,
+      "title": "Frontend Developer",
+      "company": "Creative Studio Co.",
+      "location": "Austin, TX",
+      "salary": "$95,000 - $125,000",
+      "type": "Part-time",
+      "description": "Create responsive and interactive web interfaces. Focus on modern frontend frameworks and best practices.",
+      "postedDate": "2024-06-06",
+      "requirements": ["React", "TypeScript", "CSS", "Responsive Design"]
+    },
+    {
+      "id": 14,
+      "title": "GraphQL Developer",
+      "company": "Tech Innovators Inc.",
+      "location": "New York, NY",
+      "salary": "$115,000 - $145,000",
+      "type": "Full-time",
+      "description": "Build efficient APIs using GraphQL. Optimize data fetching and improve application performance.",
+      "postedDate": "2024-06-05",
+      "requirements": ["GraphQL", "Node.js", "Apollo", "JavaScript"]
+    },
+    {
+      "id": 15,
+      "title": "Systems Administrator",
+      "company": "Infrastructure Pro",
+      "location": "Boston, MA",
+      "salary": "$100,000 - $130,000",
+      "type": "Full-time",
+      "description": "Manage and maintain company IT infrastructure. Ensure system uptime and implement security best practices.",
+      "postedDate": "2024-06-04",
+      "requirements": ["Linux", "Windows Server", "Networking", "Security"]
+    }
+  ]
+}

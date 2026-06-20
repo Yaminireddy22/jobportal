@@ -1,0 +1,29 @@
+{
+  "name": "jobportal",
+  "version": "1.0.0",
+  "description": "Advanced Industry-Level Job Opportunities Portal Front-End",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8000 -o",
+    "serve": "http-server -p 8000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "job",
+    "portal",
+    "search",
+    "filter",
+    "responsive",
+    "dark-mode",
+    "accessibility"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/jobportal.git"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
